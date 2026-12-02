@@ -1,0 +1,12 @@
+Musemind local WordPress recreation
+
+The included artwork is original illustration and is not actual client, product, employee, or office photography. The relevant portfolio cards link to the agency’s published case studies.
+
+Included illustrations:
+- glass-loop.webp: translucent optical glass loop positioned in a pale, softly lit architectural room.
+- studio.webp: sunlit design studio with exposed concrete, timber desks, and quiet candid activity.
+- wayline.webp, stride.webp, atelier-vale.webp, relay.webp: isolated mockups of a project dashboard, finance app, architecture website, and shipment tracking concept.
+- operations.webp, security.webp, analytics.webp, identity.webp: original bilingual dashboard, laptop website, analytics, and colored packaging concepts.
+- studio-wide.webp, studio-corridor.webp, studio-workshop.webp, studio-meeting.webp: illustrative design studio interiors and a candid workshop.
+
+Instrument Sans is redistributed under the SIL Open Font License (assets/studio/OFL.txt). The showreel, company deck, review profiles, and case studies are linked from the public reference and are not part of the theme archive.

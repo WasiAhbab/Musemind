@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1240px",
+      "wideSize": "1590px"
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "slug": "ink", "color": "#121517", "name": "Ink" },
+        { "slug": "paper", "color": "#ffffff", "name": "Paper" },
+        { "slug": "olive", "color": "#485100", "name": "Olive" },
+        { "slug": "mist", "color": "#e5e9eb", "name": "Mist" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "studio",
+          "name": "Instrument Sans",
+          "fontFamily": "Instrument Sans, system-ui, sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Instrument Sans",
+              "fontStyle": "normal",
+              "fontWeight": "400 700",
+              "src": [ "file:./assets/studio/instrument-sans.woff2" ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": { "background": "#ffffff", "text": "#121517" },
+    "spacing": { "blockGap": "0" },
+    "typography": { "fontFamily": "var:preset|font-family|studio", "fontSize": "17px", "lineHeight": "1.55" },
+    "elements": {
+      "link": { "color": { "text": "inherit" }, "typography": { "textDecoration": "none" } }
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Studio Header", "area": "header" },
+    { "name": "footer", "title": "Studio Footer", "area": "footer" }
+  ]
+}

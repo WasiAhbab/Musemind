@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+*.sqlite
+*.sqlite-*
+node_modules/
+wp-config.php
+WordPress login.txt
